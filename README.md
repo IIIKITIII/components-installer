@@ -30,7 +30,7 @@
 ## Скриншоты
 
 <div align="center">
-<img src="docs/screen-settings.png" width="49%" alt="Настройки" />
+<img src="docs/screen-settings.png" width="49%" alt="Обновление" />
 </div>
 
 ## Требования
